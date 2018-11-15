@@ -1,0 +1,3 @@
+I fixed so many things in the fork that I should probably list out those changes I made in case I forget them.
+
+There were things pertaining to saving of radio buttons and checkboxes, as well as Child Lookups (and associating them to Parent lookups). In some cases I have to identify the parent lookup dropdowns using their class attributes so they can behave a little differently, and so the stratus-forms-1.5.js has been adjusted to accommodate those extra parameters I am adding...
